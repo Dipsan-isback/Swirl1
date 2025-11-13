@@ -1,0 +1,208 @@
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background:linear-gradient(to right, black, white);
+  height: 50px;
+}
+
+
+li {
+  float: left;
+}
+
+li a {
+  display: block;
+  color: white;
+  font-weight: 600;
+  font-size: larger;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  
+}
+.navbar{
+    position:sticky;
+}
+
+li a:hover {
+  color: rgb(46, 46, 255);
+  transition:  .5s;
+}
+#img{
+    float: right;
+    margin-right: 8px;
+    margin-top: 5px;
+
+}
+.btn{
+    float: right;
+    align-content: center;
+    margin-top: 10px;
+    margin-left: 10px;
+    margin-right: 20px;
+    padding-bottom: 2px;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    color: black;
+    display: block;
+    border: 2px solid black;
+    padding: 5px 5px 5px 5px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+.button{
+    float: right;
+    align-content: center;
+    margin-top: 10px;
+    margin-left: 20px;
+    margin-right: 5px;
+    padding-bottom: 2px;
+    text-decoration: none;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: larger;
+    color: black;
+    display: block;
+    border: 2px solid black;
+    padding: 5px 15px 5px 15px;
+    margin-bottom: 20px;
+    border-radius: 20px;
+}
+.btn:hover{
+    color: #fff;
+    background: linear-gradient(to right, white, black);
+    transition: .1s;
+}
+.button:hover{
+    color: #fff;
+    background: linear-gradient(to right, white, black);
+    transition: .1s;
+}
+#image{
+    width: 800px;
+    height: 650px;
+    float: right;
+    margin-right: none;
+    
+}
+
+.h1{
+    color: #000000;
+    font-weight: 600;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    margin-left: 40px;
+}
+#p{
+    color: black;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-left: 50px;
+    font-size: x-large;
+    border: 2px solid white;
+    border-radius: 50px;
+    background:linear-gradient(to right, skyblue, white);
+    display:inline-flex;
+    padding:20px 20px 20px 20px
+}
+#photo{
+    float: left;
+    width: 500px
+}
+.para{
+    float: left;
+    margin-left: 75px;
+    font-size: x-large;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    font-weight: 600;
+    
+}
+.anthem{
+    float: left;
+    margin-left: 260px;
+    font-size: medium;
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+     
+}
+#p2{
+    float: left;
+    margin-right: 100px;
+    font-size: medium;
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transform: translateX(-0px);
+    transform: translateY(-150px);
+}
+#p3{
+    float: left;
+    font-size: medium;
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transform: translateX(50px);
+    transform: translateY(-170px);
+
+}
+#p4{
+    font-size: medium;
+    text-align: justify;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    transform: translateY(-320px);
+    margin-left: 270px;
+}
+#p5{
+   float: left;
+   font-size: medium;
+   text-align: justify;
+   font-family: Verdana, Geneva, Tahoma, sans-serif;
+   transform: translateY(-320px);
+   margin-left: -250px;
+}
+#history{
+   margin: 20px 0px 0 0;
+   float: right;
+   width: 800px;
+}
+#jersey{
+    width:250px;
+    transform: translateY(-315px);
+    margin-right: 2px;
+    margin-left: 75px;
+    height:160px;
+}
+#ucl{
+    width: 250px;
+    float: left;
+    transform: translateY(-165px);
+}
+#gather{
+    width: 250px;
+    height: 150px;
+    float: right;
+    transform: translateY(-320px);
+    margin-right: 5px;
+}
+#attacking{
+    float: left;
+    width: 250px;
+    transform: translateY(-480px);
+}
+#hala{
+    width: 250px;
+    margin-top: -600px;
+    transform: translateY(-90px);
+}
+#bernabeu{
+    width: 800px;
+    height: 400px;
+    float: right;
+margin-top: -460px;
+}
+#footer{
+    background-color: black;
+    color: #fff;
+    margin: 0 0 0 0;
+    padding: 0px 0px 0px 0px ;
+
+}
